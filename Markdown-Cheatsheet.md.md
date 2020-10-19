@@ -74,17 +74,20 @@ alert(s);
 s = "Python syntax highlighting"
 print s
 ```
- 
-```
-No language indicated, so no syntax highlighting. 
-But let's throw in a <b>tag</b>.
+
 ```
 var s = "JavaScript syntax highlighting";
 alert(s);
+```
+
+```
 s = "Python syntax highlighting"
 print s
-No language indicated, so no syntax highlighting in Markdown Here (varies on Github). 
-But let's throw in a <b>tag</b>.
+```
+
+```
+No language indicated, so no syntax highlighting in Markdown Here.
+```
 
 ````
 Blocks of code are either fenced by lines with three back-ticks ```, or are indented with four spaces. I recommend only using the fenced code blocks -- they're easier and only they support syntax highlighting.
@@ -98,10 +101,6 @@ alert(s);
 s = "Python syntax highlighting"
 print s
 ```
- 
-```
-No language indicated, so no syntax highlighting.
-```
 
 ```
 var s = "JavaScript syntax highlighting";
@@ -112,6 +111,9 @@ alert(s);
 s = "Python syntax highlighting"
 print s
 ```
+
 ```
 No language indicated, so no syntax highlighting in Markdown Here.
+```
+
 ````
