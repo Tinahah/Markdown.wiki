@@ -1,11 +1,12 @@
 Welcome to the Markdown wiki!
 
 # Link
-```
-[markdown syntax](https://www.markdownguide.org/basic-syntax/)
-```
 
 [markdown syntax](https://www.markdownguide.org/basic-syntax/)
+
+```
+[markdown syntax](https://www.markdownguide.org/basic-syntax/)
+```
 
 
 # Headers
