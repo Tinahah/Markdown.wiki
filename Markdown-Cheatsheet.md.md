@@ -54,7 +54,7 @@ Combined emphasis with **asterisks and _underscores_**.
 Strikethrough uses two tildes. ~~Scratch this.~~
 ```
 
-#Code Blocks and Syntax Highlighting
+# Code Blocks and Syntax Highlighting
 
 Inline `code` has `back-ticks around` it.
 Inline code has back-ticks around it.
